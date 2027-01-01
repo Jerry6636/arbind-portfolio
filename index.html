@@ -1,183 +1,280 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arbind Kumar Singh — Digital Marketing &amp; Paid Media Portfolio</title>
-<meta name="description" content="Portfolio of Arbind Kumar Singh, a digital marketer in Greater London specialising in Meta Ads, Google Ads, SEO and content-led growth. Digital Marketing Specialist at Infosys Ltd. (2023–2024), founder of Subscription Kathmandu and creator of ARTOON.">
+<title>Arbind Kumar Singh — Digital Marketing &amp; Paid Media Specialist | Portfolio</title>
+<meta name="description" content="Portfolio of Arbind Kumar Singh, a Digital Marketing & Paid Media Specialist in Greater London. +40% qualified leads and −30% CPA at Infosys Ltd., founder of Subscription Kathmandu (5,000+ active users) and creator of ARTOON (~152K Instagram followers).">
 <style>
   :root{
-    --ink:#1a2332; --muted:#5b6b82; --accent:#0b5cad; --accent-soft:#e8f1fa;
-    --line:#dbe4ee; --bg:#ffffff; --card:#f7fafc;
+    --ink:#17222f; --body:#2c3a4f; --muted:#5b6b82;
+    --accent:#0b5cad; --accent-dark:#0d2137; --accent-soft:#e8f1fa;
+    --line:#dbe4ee; --bg:#ffffff; --card:#f7fafc; --gold:#b8860b;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
-  header{background:linear-gradient(135deg,#0d2137,#0b5cad);color:#fff;padding:56px 0 44px}
-  .hero{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  a{color:var(--accent)}
+
+  /* Header */
+  header{background:linear-gradient(135deg,#0d2137,#0b5cad);color:#fff;padding:54px 0 40px}
+  .hero{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
   .hero-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.65);box-shadow:0 6px 22px rgba(0,0,0,.35);flex:0 0 auto}
-  header h1{font-size:2.3rem;letter-spacing:.5px;line-height:1.2}
-  header .role{font-size:1.15rem;font-weight:600;color:#bcd8f5;margin-top:6px}
-  header .loc{color:#dbe9f8;margin-top:4px}
+  header h1{font-size:2.35rem;letter-spacing:.4px;line-height:1.15}
+  header .role{font-size:1.14rem;font-weight:600;color:#bcd8f5;margin-top:7px;max-width:560px}
+  header .loc{color:#dbe9f8;margin-top:5px;font-size:.98rem}
   .contact{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
-  .contact a,.contact span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;padding:6px 14px;border-radius:999px;font-size:.92rem}
-  .contact a:hover{background:rgba(255,255,255,.25)}
-  section{padding:34px 0 6px}
-  h2{font-size:1.35rem;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:4px;margin-bottom:16px}
-  p{margin-bottom:12px;color:#2c3a4f}
-  .skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-  .skills li{background:var(--accent-soft);color:var(--accent);border:1px solid var(--line);padding:5px 13px;border-radius:999px;font-size:.92rem;font-weight:600}
-  .job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:16px}
-  .job h3{font-size:1.08rem}
-  .job .meta{color:var(--muted);font-size:.92rem;margin-bottom:8px}
-  .job ul{margin-left:20px;color:#2c3a4f}
-  .job li{margin-bottom:5px}
+  .contact a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;padding:7px 15px;border-radius:999px;font-size:.92rem;font-weight:600}
+  .contact a:hover{background:rgba(255,255,255,.26)}
+
+  /* Results strip */
+  .metrics{background:var(--accent-dark);padding:0 0 34px}
+  .metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .metric{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:16px 14px;text-align:center}
+  .metric .num{display:block;font-size:1.65rem;font-weight:800;color:#fff;line-height:1.15}
+  .metric .lbl{display:block;font-size:.83rem;color:#bcd8f5;margin-top:4px;line-height:1.35}
+
+  /* Sections */
+  main section{padding:36px 0 4px}
+  h2{font-size:1.35rem;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:4px;margin-bottom:18px}
+  p{margin-bottom:12px;color:var(--body)}
+  .lead{font-size:1.04rem}
+
+  /* Case studies */
+  .case{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:24px 26px;margin-bottom:20px}
+  .case h3{font-size:1.16rem;line-height:1.35}
+  .case .meta{color:var(--muted);font-size:.92rem;margin:3px 0 14px}
+  .case h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin:14px 0 5px}
+  .case h4:first-of-type{margin-top:0}
+  .case ul{margin-left:20px;color:var(--body)}
+  .case li{margin-bottom:5px}
+  .case p{margin-bottom:0}
+  .results{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+  .results span{background:#fff;border:1px solid var(--accent);color:var(--accent-dark);border-radius:8px;padding:6px 12px;font-size:.92rem}
+  .results b{color:var(--accent)}
+
+  /* Skills */
+  .skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .skill-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .skill-card h3{font-size:1rem;color:var(--accent-dark);margin-bottom:6px}
+  .skill-card p{margin:0;font-size:.95rem}
+
+  /* Links */
   .links{list-style:none}
-  .links li{margin-bottom:10px}
-  .links a{color:var(--accent);font-weight:600;text-decoration:none}
+  .links li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+  .links a{color:var(--accent);font-weight:700;text-decoration:none;font-size:1.02rem}
   .links a:hover{text-decoration:underline}
-  .links .desc{color:var(--muted);font-size:.93rem}
-  .certs{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:18px 22px;color:#2c3a4f}
-  footer{margin-top:40px;border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);font-size:.9rem;text-align:center}
-  @media (max-width:560px){header h1{font-size:1.8rem}}
+  .links .desc{display:block;color:var(--muted);font-size:.93rem;margin-top:2px}
+
+  /* Certs / awards / education */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:14px}
+  .card h3{font-size:1.05rem}
+  .card .meta{color:var(--muted);font-size:.92rem;margin-top:2px}
+  .card p{margin:6px 0 0}
+  .certs a{font-weight:700;text-decoration:none}
+  .certs a:hover{text-decoration:underline}
+  .award-badge{color:var(--gold);font-weight:700}
+
+  /* Contact CTA */
+  .cta{background:linear-gradient(135deg,#0d2137,#0b5cad);border-radius:14px;color:#fff;padding:30px 28px;text-align:center;margin:38px 0 8px}
+  .cta h2{border:none;color:#fff;margin-bottom:8px;padding:0}
+  .cta p{color:#dbe9f8;margin-bottom:18px}
+  .cta .contact{justify-content:center;margin-top:0}
+
+  footer{margin-top:34px;border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);font-size:.9rem;text-align:center}
+
+  @media (max-width:640px){
+    header{padding:40px 0 30px}
+    header h1{font-size:1.85rem}
+    .hero{gap:20px}
+    .hero-photo{width:118px;height:118px}
+    .metrics-grid{grid-template-columns:1fr 1fr}
+    .skill-grid{grid-template-columns:1fr}
+    .case{padding:20px 18px}
+  }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap hero">
-    <img class="hero-photo" src="profile-photo-pro.jpg" alt="Arbind Kumar Singh">
+    <img class="hero-photo" src="profile-photo-pro.jpg" alt="Portrait of Arbind Kumar Singh">
     <div>
       <h1>Arbind Kumar Singh</h1>
-      <div class="role">Digital Marketing &amp; Paid Media — Meta Ads &amp; Google Ads</div>
+      <div class="role">Digital Marketing &amp; Paid Media Specialist — SEO, Google Ads &amp; Meta Ads</div>
       <div class="loc">Greater London, UK</div>
       <div class="contact">
         <a href="tel:+447867572546">07867 572546</a>
         <a href="mailto:arbindkumarsingh380@gmail.com">arbindkumarsingh380@gmail.com</a>
-        <a href="https://artoonkahaniyan.com" target="_blank" rel="noopener">artoonkahaniyan.com</a>
         <a href="https://www.linkedin.com/in/arbind-kumar-singh" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://artoonkahaniyan.com" target="_blank" rel="noopener">artoonkahaniyan.com</a>
       </div>
     </div>
   </div>
 </header>
 
-<div class="wrap">
+<div class="metrics" role="region" aria-label="Headline results">
+  <div class="wrap metrics-grid">
+    <div class="metric"><span class="num">+40%</span><span class="lbl">qualified leads at Infosys Ltd.</span></div>
+    <div class="metric"><span class="num">−30%</span><span class="lbl">cost per acquisition on Google Ads / PPC</span></div>
+    <div class="metric"><span class="num">5,000+</span><span class="lbl">active users built at Subscription Kathmandu</span></div>
+    <div class="metric"><span class="num">~152K</span><span class="lbl">Instagram followers on the account I manage</span></div>
+  </div>
+</div>
+
+<main class="wrap">
 
   <section id="about">
     <h2>About</h2>
-    <p>Digital Marketing &amp; Paid Media Specialist with 4+ years' experience delivering performance-focused campaigns across SEO, paid advertising (Google Ads and Meta Ads), social media, content and website management. At Infosys Ltd., drove measurable growth in qualified leads, conversions and organic traffic across B2B and B2C services; as founder of Subscription Kathmandu, scaled a digital subscription platform to 5,000+ active users. Creator of ARTOON, a multi-platform Hindi content brand, managing an Instagram account of ~152K followers. Holds an MSc in Computer Science from Ravensbourne University London — bringing a technical, data-led approach to campaign performance and audience growth.</p>
+    <p class="lead">Digital Marketing &amp; Paid Media Specialist with 4+ years' experience delivering performance-focused campaigns across SEO, paid advertising (Google Ads and Meta Ads), social media, content and website management. At Infosys Ltd. I drove measurable growth in qualified leads, conversions and organic traffic across B2B and B2C services; as founder of Subscription Kathmandu I scaled a digital subscription platform to 5,000+ active users; and I now run ARTOON, a multi-platform Hindi content brand with an Instagram audience of ~152K followers. I hold an MSc in Computer Science from Ravensbourne University London, which gives my marketing a technical, data-led edge.</p>
+  </section>
+
+  <section id="case-studies">
+    <h2>Case Studies</h2>
+
+    <article class="case">
+      <h3>+40% Qualified Leads and −30% CPA — Infosys Ltd.</h3>
+      <div class="meta">Digital Marketing Specialist · Infosys Ltd., Bangalore, India · Jan 2023 – Mar 2024</div>
+      <h4>The challenge</h4>
+      <p>Multi-channel B2B and B2C campaigns needed to generate more qualified leads and conversions, while paid acquisition costs had to come down and organic visibility had to grow.</p>
+      <h4>What I did</h4>
+      <ul>
+        <li>Led and executed multi-channel digital marketing campaigns across B2B and B2C services.</li>
+        <li>Managed and optimised Google Ads and PPC campaigns, improving paid traffic quality while reducing cost per acquisition.</li>
+        <li>Delivered SEO strategies across key service pages to grow organic traffic.</li>
+        <li>Worked with design and development teams to optimise landing pages for engagement and conversion.</li>
+        <li>Tracked ROI, user behaviour and campaign effectiveness through Google Analytics and performance dashboards.</li>
+      </ul>
+      <h4>Results</h4>
+      <div class="results">
+        <span><b>+40%</b> qualified leads</span>
+        <span><b>+35%</b> conversions</span>
+        <span><b>−30%</b> cost per acquisition</span>
+        <span><b>+25%</b> organic traffic</span>
+        <span><b>+28%</b> landing-page engagement</span>
+      </div>
+    </article>
+
+    <article class="case">
+      <h3>0 to 5,000+ Active Users — Subscription Kathmandu</h3>
+      <div class="meta">Founder &amp; Digital Marketing Lead · Subscription Kathmandu, Nepal · Mar 2020 – Present</div>
+      <h4>The challenge</h4>
+      <p>A brand-new digital subscription platform had to be launched and grown from zero — audience, traffic, engagement and trust all had to be built from scratch, with me owning the entire digital side.</p>
+      <h4>What I did</h4>
+      <ul>
+        <li>Owned the end-to-end digital strategy: SEO, paid advertising, social media, content planning and analytics.</li>
+        <li>Ran targeted SEO, paid ads and social campaigns to acquire and retain users.</li>
+        <li>Designed and managed the platform's websites and landing pages, aligned to growth objectives.</li>
+        <li>Built reach and brand trust through influencer collaborations and digital partnerships.</li>
+      </ul>
+      <h4>Results</h4>
+      <div class="results">
+        <span><b>5,000+</b> active users</span>
+        <span><b>+60%</b> year-on-year engagement growth</span>
+      </div>
+    </article>
+
+    <article class="case">
+      <h3>Launching a Content Brand Across Four Platforms — ARTOON</h3>
+      <div class="meta">Creator &amp; Digital Marketer · ARTOON / ARTOON Kahaniyan, London, UK · Dec 2026 – Present</div>
+      <h4>The challenge</h4>
+      <p>Launch a new Hindi horror content brand and its website from zero, and grow it with a daily, search-led publishing system rather than one-off posts.</p>
+      <h4>What I did</h4>
+      <ul>
+        <li>Run the brand end-to-end across YouTube, Facebook, Instagram and TikTok — content strategy, production, publishing and promotion.</li>
+        <li>Publish daily SEO-led stories on artoonkahaniyan.com, owning keyword research, on-page SEO, the sitemap and Google Search Console indexing.</li>
+        <li>Iterate on hooks, titles and thumbnails using platform analytics to improve retention, reach and watch time.</li>
+      </ul>
+      <h4>Results</h4>
+      <div class="results">
+        <span><b>~152K</b> Instagram followers (@artoonkahaniya)</span>
+        <span><b>Daily</b> SEO-led stories published on my own website</span>
+        <span><b>4 platforms</b> run under one content system</span>
+      </div>
+    </article>
+
   </section>
 
   <section id="skills">
-    <h2>Core Skills</h2>
-    <ul class="skills">
-      <li>Meta Ads (Facebook &amp; Instagram)</li>
-      <li>Google Ads &amp; PPC</li>
-      <li>Campaign Optimisation</li>
-      <li>SEO (On-page, Technical, Content-led)</li>
-      <li>Keyword Research</li>
-      <li>Google Search Console</li>
-      <li>WordPress / CMS Website Management</li>
-      <li>Social Media Marketing</li>
-      <li>Content Planning, Copywriting &amp; Blogging</li>
-      <li>Short-Form Video</li>
-      <li>Cross-Platform Publishing</li>
-      <li>Google Analytics &amp; Performance Reporting</li>
-      <li>Conversion Optimisation &amp; Lead Generation</li>
-      <li>Email Marketing &amp; Automation</li>
-      <li>Canva</li>
-      <li>CapCut</li>
-    </ul>
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h3>Paid Media</h3>
+        <p>Meta Ads (Facebook &amp; Instagram), Google Ads, PPC &amp; campaign optimisation</p>
+      </div>
+      <div class="skill-card">
+        <h3>SEO &amp; Web</h3>
+        <p>SEO (on-page, technical, content-led), keyword research, Google Search Console, WordPress / CMS website management</p>
+      </div>
+      <div class="skill-card">
+        <h3>Content &amp; Social</h3>
+        <p>Social media marketing (Facebook, Instagram, TikTok, X), content planning, copywriting &amp; blogging, short-form video strategy &amp; production</p>
+      </div>
+      <div class="skill-card">
+        <h3>Analytics &amp; Growth</h3>
+        <p>Google Analytics &amp; performance reporting, conversion optimisation &amp; lead generation, email marketing &amp; automation, Canva, CapCut</p>
+      </div>
+    </div>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-
-    <div class="job">
-      <h3>Creator &amp; Digital Marketer — ARTOON / ARTOON Kahaniyan</h3>
-      <div class="meta">Dec 2026 – Present · London, UK</div>
-      <ul>
-        <li>Run a Hindi horror content brand end-to-end across YouTube, Facebook, Instagram and TikTok — content strategy, production, publishing and promotion.</li>
-        <li>Publish daily SEO-led stories on own website artoonkahaniyan.com; own keyword research, on-page SEO, sitemap and Google Search Console indexing.</li>
-        <li>Iterate on hooks, titles and thumbnails using platform analytics to improve retention, reach and watch time.</li>
-        <li>Manage an Instagram account with ~152K followers (@artoonkahaniya).</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <h3>Founder &amp; Digital Marketing Lead — Subscription Kathmandu, Nepal</h3>
-      <div class="meta">Mar 2020 – Present</div>
-      <ul>
-        <li>Founded and scaled a digital subscription platform to 5,000+ active users through targeted SEO, paid ads and social campaigns.</li>
-        <li>Owned end-to-end digital strategy including website management, content planning, paid advertising and analytics.</li>
-        <li>Designed and managed multiple websites and landing pages aligned to business growth objectives.</li>
-        <li>Delivered 60% year-on-year engagement growth through content-led and social media strategies.</li>
-        <li>Managed influencer collaborations and digital partnerships to expand reach and brand trust.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <h3>Digital Marketing Specialist — Infosys Ltd., Bangalore, India</h3>
-      <div class="meta">Jan 2023 – Mar 2024</div>
-      <ul>
-        <li>Led and executed multi-channel digital marketing campaigns across B2B and B2C services, driving a 40% increase in qualified leads and a 35% uplift in conversions.</li>
-        <li>Managed Google Ads and PPC campaigns, reducing cost-per-acquisition by 30% while increasing paid traffic quality.</li>
-        <li>Delivered SEO strategies resulting in 25% growth in organic traffic across key service pages.</li>
-        <li>Collaborated with design and development teams to optimise landing pages, improving engagement by 28%.</li>
-        <li>Used Google Analytics and performance dashboards to track ROI, user behaviour and campaign effectiveness.</li>
-      </ul>
-    </div>
-
-  </section>
-
-  <section id="links">
+  <section id="work-online">
     <h2>My Work Online</h2>
     <ul class="links">
-      <li><a href="https://artoonkahaniyan.com" target="_blank" rel="noopener">ARTOON Kahaniyan — Blog &amp; Website</a><br>
-        <span class="desc">Daily SEO-led Hindi horror stories; keyword research, on-page SEO and Search Console indexing managed by me.</span></li>
-      <li><a href="https://www.youtube.com/@ARTOONKahani" target="_blank" rel="noopener">YouTube — ARTOON (@ARTOONKahani)</a><br>
+      <li><a href="https://artoonkahaniyan.com" target="_blank" rel="noopener">ARTOON Kahaniyan — Website &amp; Blog</a>
+        <span class="desc">My own website: daily SEO-led Hindi horror stories, with keyword research, on-page SEO, sitemap and Search Console indexing managed by me.</span></li>
+      <li><a href="https://www.youtube.com/@ARTOONKahani" target="_blank" rel="noopener">YouTube — ARTOON (@ARTOONKahani)</a>
         <span class="desc">Hindi horror story channel: long videos and daily Shorts, with hooks, titles and thumbnails iterated from analytics.</span></li>
-      <li><a href="https://www.instagram.com/artoonkahaniya" target="_blank" rel="noopener">Instagram — @artoonkahaniya</a><br>
+      <li><a href="https://www.instagram.com/artoonkahaniya" target="_blank" rel="noopener">Instagram — @artoonkahaniya</a>
         <span class="desc">Content account managed by me, ~152K followers.</span></li>
+      <li><a href="https://www.linkedin.com/in/arbind-kumar-singh" target="_blank" rel="noopener">LinkedIn — Arbind Kumar Singh</a>
+        <span class="desc">My professional profile and experience history.</span></li>
     </ul>
   </section>
 
   <section id="certificates">
     <h2>Certificates</h2>
-    <div class="certs">
-      <p><a href="certificates/introduction-to-cloud-computing.pdf" target="_blank" rel="noopener">Introduction to Cloud Computing</a> — completed 21 June 2025</p>
-      <p><a href="certificates/software-engineering.pdf" target="_blank" rel="noopener">Software Engineering</a> — completed 21 June 2025</p>
-      <!-- To add another certificate later, put its file in the /certificates folder and add one line per certificate here, e.g.:
-      <p><a href="certificates/certificate-name.pdf" target="_blank" rel="noopener">Certificate Name</a></p>
-      -->
+    <div class="card certs">
+      <p><a href="certificates/introduction-to-cloud-computing.pdf" target="_blank" rel="noopener">Introduction to Cloud Computing</a> — Infosys Course Completion Certificate · 21 June 2025</p>
+      <p><a href="certificates/software-engineering.pdf" target="_blank" rel="noopener">Software Engineering</a> — Infosys Course Completion Certificate · 21 June 2025</p>
     </div>
   </section>
 
   <section id="awards">
     <h2>Awards</h2>
-    <div class="job">
-      <h3>Best Digital Campaign of the Year (2024)</h3>
+    <div class="card">
+      <h3><span class="award-badge">Best Digital Campaign of the Year (2024)</span></h3>
       <div class="meta">Infosys Annual Excellence Awards</div>
     </div>
   </section>
 
   <section id="education">
     <h2>Education</h2>
-    <div class="job">
+    <div class="card">
       <h3>MSc Computer Science — Ravensbourne University London</h3>
       <div class="meta">May 2025 – April 2026 · Degree complete</div>
       <p>Relevant strengths: data analytics, web technologies and analytical problem-solving — applied to tracking, SEO and performance analysis.</p>
     </div>
-    <div class="job">
+    <div class="card">
       <h3>Bachelor of Technology (BTech), Computer Science &amp; Engineering — Visvesvaraya Technological University, Belagavi</h3>
       <div class="meta">2020 – 2024</div>
     </div>
   </section>
 
-</div>
+  <div class="cta">
+    <h2>Get in Touch</h2>
+    <p>I am a Digital Marketing &amp; Paid Media Specialist based in Greater London. The fastest way to reach me is by email or phone.</p>
+    <div class="contact">
+      <a href="mailto:arbindkumarsingh380@gmail.com">arbindkumarsingh380@gmail.com</a>
+      <a href="tel:+447867572546">07867 572546</a>
+      <a href="https://www.linkedin.com/in/arbind-kumar-singh" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+</main>
 
 <footer>
-  <div class="wrap">Arbind Kumar Singh · Greater London, UK · arbindkumarsingh380@gmail.com</div>
+  <div class="wrap">Arbind Kumar Singh · Digital Marketing &amp; Paid Media Specialist · Greater London, UK</div>
 </footer>
 
 </body>
